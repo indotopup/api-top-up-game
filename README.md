@@ -14,6 +14,7 @@ English summary below.
 | `examples/telegram-bot` | Kerangka bot Telegram top up game (Node.js) |
 | `spec/openapi.json` | Spesifikasi OpenAPI 3 resmi |
 | `spec/postman_collection.json` | Koleksi Postman, tinggal impor dan isi variabel `api_key` |
+| `docs/` | Panduan [API cek ID game](docs/api-cek-id-game.md) dan [Auto-Fallback](docs/auto-fallback.md) |
 
 ## Mulai cepat
 
